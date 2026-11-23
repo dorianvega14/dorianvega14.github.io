@@ -5,3 +5,89 @@
 
   All of your CSS goes in this file.
 */
+/*
+  ITD110 Zen Garden Project
+  Your name: Dorian Vega
+  Your design concept (one sentence):Make a retro website to recreate the GHC website.
+
+  All of your CSS goes in this file.
+*/
+table, tr, th, td{
+    border: 1px Lavender solid;
+    border-collapse: collapse;
+    border-radius: 10px;
+    background-color: LemonChiffon;
+}
+header{
+    border: 5px black solid;
+    margin: 20px;
+    margin-left: 0px;
+    padding: 100px;
+    text-align: left;
+    background-color:rgb(245, 242, 232);
+    color:white;
+    font-family: 'Times New Roman', Georgia, serif;
+}
+body{
+    background-color:rgb(245, 242, 232);
+    color:white;
+    font-family: 'Times New Roman', Georgia, serif;
+}
+footer{
+    background-color:rgb(245, 242, 232);
+    font-family: 'Times New Roman', Georgia, serif;
+}
+ul{
+    display:flex ;
+    flex-direction:row;
+    list-style: none;
+    padding:0;
+    margin:0;
+    justify-content:space-evenly;
+    color: white;
+}
+a{
+    background-color: Navy;
+    color: White;
+    padding:1px;
+    border:2px black solid;
+    text-decoration:none;
+}
+a:hover{
+    color: blue;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+nav { display: flex; gap: 1rem; }
+nav a { text-decoration: none; color: inherit; }
+.submenu {
+    display: none;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+.logo{
+    background-color: LemonChiffon;
+    padding: 10px;
+    border: 1px Navy;
+}
+body {
+  /* 1. Path to your image file */
+  background-image: url("images/grasshopper.png");
+
+  /* 2. Prevent the image from repeating/tiling */
+  background-repeat: no-repeat;
+
+  /* 3. Scale the image to fill the entire container */
+  background-size: cover;
+
+  /* 4. Center the image horizontally and vertically */
+  background-position: center;
+
+  /* 5. Optional: Keep the image fixed in place while scrolling */
+  background-attachment: fixed;
+
+  /* 6. Fallback color if the image fails to load */
+  background-color: #222222;
+}
