@@ -24,17 +24,17 @@ header{
     margin-left: 0vw;
     padding: 1px;
     text-align: left;
-    background-color:lemonchiffon;
-    color:lemonchiffon;
+    background-color:darkslategray;
+    color:black;
     font-family: 'Times New Roman', Georgia, serif;
 }
 body{
-    background-color:darkblue;
-    color:green;
+    background-color:lightblue;
+    color:black;
     font-family: 'Times New Roman', Georgia, serif;
 }
 footer{
-    background-color:lemonchiffon;
+    background-color:darkslategray;
     font-family: 'Times New Roman', Georgia, serif;
 }
 ul{
@@ -47,8 +47,8 @@ ul{
     color: Darkblue;
 }
 a{
-    background-color: lemonchiffon;
-    color: blue;
+    background-color: darkslategray;
+    color: black;
     padding:1px;
     border:2px solid black;
     text-decoration:none;
@@ -87,3 +87,67 @@ body {
 
   /* 5. Optional: Keep the image fixed in place while scrolling */
   background-attachment: fixed;
+
+  @media (max-width: 600px) {
+   header {
+       grid:
+           "menu" 1fr
+           "img" 1fr
+           "menu2" 1fr
+           / 1fr;
+       padding-top: 1vh;
+       padding-left: 0.5vw;
+       padding-right: 0.5vw;
+   }
+   header ul a{
+     background-color:rgba(0, 0, 0, 0.0);
+     text-align: center;
+     padding: 0.5vh;
+   }
+   header ul {
+     list-style-type: none;
+     display:grid;
+     grid-template-columns: repeat(3, 1fr);
+   }
+   #site-footer {
+       display: flex;
+       flex-direction: column;
+
+   }
+   #footer-nav {
+     flex-wrap: wrap;
+   }
+   #logo img{
+     width: 100vw;
+   }
+   #hero img {
+     width: 100vw;
+     height: 25vh;
+     padding: 0;
+   }
+   #hero {
+     padding: 0;
+   }
+   #quick-links-list {
+     margin: 0.5vw;padding: 0.5vw;
+   }
+   #quick-links a img{
+     width: 20vw;
+     padding: 1vw;
+   }
+   .quick-link-list {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 1vw;
+   }
+   #events ul{
+     display:grid;
+     list-style-type: none;
+     grid-template-rows: repeat(4, 1fr);
+     gap: 0.5vw;
+   }
+   .card-list {
+     grid-template-columns: repeat(3, 1fr);
+   }
+}
+
