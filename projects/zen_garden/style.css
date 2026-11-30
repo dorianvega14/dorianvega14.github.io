@@ -24,17 +24,17 @@ header{
     margin-left: 0px;
     padding: 100px;
     text-align: left;
-    background-color:rgb(245, 242, 232);
-    color:white;
+    background-color:red;
+    color:red;
     font-family: 'Times New Roman', Georgia, serif;
 }
 body{
-    background-color:rgb(245, 242, 232);
-    color:white;
+    background-color:red;
+    color:green;
     font-family: 'Times New Roman', Georgia, serif;
 }
 footer{
-    background-color:rgb(245, 242, 232);
+    background-color:red;
     font-family: 'Times New Roman', Georgia, serif;
 }
 ul{
@@ -47,14 +47,14 @@ ul{
     color: white;
 }
 a{
-    background-color: Navy;
-    color: White;
+    background-color: red;
+    color: blue;
     padding:1px;
     border:2px black solid;
     text-decoration:none;
 }
 a:hover{
-    color: blue;
+    color: red;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 nav { display: flex; gap: 1rem; }
