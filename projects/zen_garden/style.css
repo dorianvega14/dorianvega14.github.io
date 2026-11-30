@@ -15,26 +15,26 @@
 table, tr, th, td{
     border: 1px Lavender solid;
     border-collapse: collapse;
-    border-radius: 10px;
-    background-color: LemonChiffon;
+    border-radius: 1px;
+    background-color:lemonchiffon;
 }
 header{
-    border: 5px black solid;
-    margin: 20px;
-    margin-left: 0px;
-    padding: 100px;
+    border: 1vw black solid;
+    margin: 1px;
+    margin-left: 0vw;
+    padding: 1px;
     text-align: left;
-    background-color:red;
-    color:red;
+    background-color:lemonchiffon;
+    color:lemonchiffon;
     font-family: 'Times New Roman', Georgia, serif;
 }
 body{
-    background-color:red;
+    background-color:darkblue;
     color:green;
     font-family: 'Times New Roman', Georgia, serif;
 }
 footer{
-    background-color:red;
+    background-color:lemonchiffon;
     font-family: 'Times New Roman', Georgia, serif;
 }
 ul{
@@ -44,13 +44,13 @@ ul{
     padding:0;
     margin:0;
     justify-content:space-evenly;
-    color: white;
+    color: Darkblue;
 }
 a{
-    background-color: red;
+    background-color: lemonchiffon;
     color: blue;
     padding:1px;
-    border:2px black solid;
+    border:2px solid black;
     text-decoration:none;
 }
 a:hover{
@@ -69,8 +69,8 @@ nav a { text-decoration: none; color: inherit; }
 }
 .logo{
     background-color: LemonChiffon;
-    padding: 10px;
-    border: 1px Navy;
+    padding: 10vw;
+    border: 1vw Navy;
 }
 body {
   /* 1. Path to your image file */
@@ -87,7 +87,3 @@ body {
 
   /* 5. Optional: Keep the image fixed in place while scrolling */
   background-attachment: fixed;
-
-  /* 6. Fallback color if the image fails to load */
-  background-color: #222222;
-}
