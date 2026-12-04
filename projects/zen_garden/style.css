@@ -149,6 +149,16 @@ body {
    .card-list {
      grid-template-columns: repeat(3, 1fr);
    }
+   .card-list {
+display:grid;
+grid-template-columns: 1fr 1fr 1fr;
+grid-template-rows: 1fr 1fr;
+gap: 1rem;
+width: 80vw;
+margin: 0 auto;
+padding: 0;
+text-align: center;
+}
 @media (max-width: 600px) {
     #utility-nav ul,
     #main-nav .menu {
