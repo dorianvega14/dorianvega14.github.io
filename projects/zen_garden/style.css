@@ -79,7 +79,7 @@ nav a { text-decoration: none; color: inherit; }
 #hero img{
         width:100vw;
 }
-#quick-links-list{
+.quick-link-list{
     display:grid;
     grid-template-columns:repeat(6, 1fr);
     gap:2rem;
@@ -92,7 +92,7 @@ nav a { text-decoration: none; color: inherit; }
     width:100%;
     list-style-type:none;
 }
-body {
+  body{
   /* 1. Path to your image file */
   background-image: url("images/grasshopper.png");
 
@@ -148,14 +148,14 @@ body {
    #hero {
      padding: 0;
    }
-   #quick-links-list {
+   .quick-link-list {
      margin: 0.5vw;padding: 0.5vw;
    }
-   #quick-links a img{
+   .quick-link a img{
      width: 20vw;
      padding: 1vw;
    }
-   #quick-link-list {
+   .quick-link-list {
      display: grid;
      grid-template-columns: repeat(6, 1fr);
      gap: 1vw;
