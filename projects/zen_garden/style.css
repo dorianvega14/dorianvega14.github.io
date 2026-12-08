@@ -160,6 +160,94 @@ padding: 0;
 text-align: center;
 }
 @media (max-width: 600px) {
+    header {
+        padding-top: 2vh;
+        padding-left: 0.5vw;
+        padding-right: 0.5vw;
+        margin: 0;
+      color: white;
+      background-color: #585656;
+    }
+    header #logo {
+      margin: 0;
+      padding-top: 8.5vh;
+      padding-right: 0;
+      padding-left:0;
+    }
+    header ul a{
+      background-color:rgba(0, 0, 0, 0.0);
+      text-align: center;
+      padding: 0.5vh;
+      color: white;
+    }
+    header ul {
+      list-style-type: none;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+
+    }
+    #site-footer {
+        display: flex;
+        flex-direction: column;
+        padding: 0.5vh;
+        margin: 0;
+    }
+    #district-contact {
+        width: 100vw;
+        margin: 0;
+    }
+    #footer-nav ul{
+      display: flex;
+      gap: 1vh;
+      flex-direction: column;
+      width: 100vw;
+    }
+    #logo img{
+      width: 100vw;
+      padding: 0;
+      margin: 0;
+    }
+    #hero img {
+      width: 100vw;
+      height: 30vh;
+      padding: 0;
+    }
+    #hero {
+      width: 100vw;
+      padding: 0;
+    }
+    .card-list img{
+      height: 20vh;
+      max-width: 70vw;
+    }
+    .card-list {
+      display:flex;
+      padding: 0.5vw;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+    .card {
+      grid-area: auto;
+    }
+    #quick-links-list {
+      margin: 0.5vw;
+      padding: 0.5vw;
+    }
+    #quick-links a img{
+      width: 20vw;
+      padding: 1vw;
+    }
+    .quick-link-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1vw;
+    }
+    #events ul{
+      display:grid;
+      list-style-type: none;
+      gap: 0.5vw;
+    }
+}
     #utility-nav ul,
     #main-nav .menu {
         flex-direction: column;
